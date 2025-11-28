@@ -1,0 +1,224 @@
+.home-container {
+  font-family: "Inter", sans-serif;
+  color: #222;
+}
+
+.hero {
+  height: 60vh;
+  background: linear-gradient(to bottom right, #003366, #0077cc);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  padding: 2rem;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+}
+
+.hero p {
+  font-size: 1.2rem;
+  max-width: 600px;
+  margin: 0 auto 1.5rem;
+}
+
+.cta-btn {
+  padding: 0.8rem 1.6rem;
+  background: white;
+  color: #003366;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.cta-btn:hover {
+  background: #e6e6e6;
+}
+
+.section {
+  width: 90%;
+  max-width: 900px;
+  margin: 3rem auto;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  margin-bottom: 0.3rem;
+}
+
+.section-subtitle {
+  color: #555;
+  margin-bottom: 1.5rem;
+}
+
+.card {
+  background: #ffffff;
+  padding: 1.6rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.12);
+  text-align: left;
+  border-left: 6px solid #0077cc;
+}
+
+.card a {
+  display: flex;
+  justify-content: center;
+  width: 100%;
+  margin-top: 1rem;
+  padding: 0.7rem 0;
+  background: #0077cc;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.2s;
+  font-weight: 600;
+}
+
+.card a:hover {
+  background: #005fa3;
+}
+.preview-box {
+  width: 100%;
+  height: 180px;
+  background: #f3f7fc;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  font-size: 0.95rem;
+  border: 2px dashed #c7d6ea;
+  margin-bottom: 1.2rem;
+}
+.card-link {
+  text-decoration: none;
+  color: inherit;
+}
+.clickable-card {
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.clickable-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.18);
+}
+.card-btn {
+  margin-top: 1rem;
+  padding: 0.7rem 0;
+  background: #0077cc;
+  color: white;
+  text-align: center;
+  border-radius: 8px;
+  font-weight: 600;
+  transition: background 0.2s;
+}
+
+.card-btn:hover {
+  background: #005fa3;
+}
+
+@media (max-width: 992px) {
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero p {
+    font-size: 1.1rem;
+  }
+
+  .section {
+    width: 95%;
+  }
+
+  .card {
+    padding: 1.4rem;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .hero {
+    height: 50vh;
+    padding: 1.5rem;
+  }
+
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+
+  .hero p {
+    font-size: 1rem;
+    max-width: 90%;
+  }
+
+  .section-title {
+    font-size: 1.7rem;
+  }
+
+  .card {
+    padding: 1.2rem;
+  }
+
+  .preview-box {
+    height: 160px;
+  }
+}
+
+
+@media (max-width: 667px) {
+  .hero {
+    height: auto;
+    padding: 3rem 1.2rem;
+  }
+
+  .hero h1 {
+    font-size: 2rem;
+  }
+
+  .hero p {
+    font-size: 0.95rem;
+  }
+
+  .cta-btn {
+    padding: 0.7rem 1.4rem;
+    font-size: 0.95rem;
+  }
+
+  .section {
+    margin: 2rem auto;
+  }
+
+  .card {
+    padding: 1rem;
+  }
+
+  .preview-box {
+    height: 140px;
+    font-size: 0.9rem;
+  }
+
+  .card-btn {
+    padding: 0.6rem 0;
+    font-size: 0.9rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .hero h1 {
+    font-size: 1.7rem;
+  }
+
+  .hero p {
+    font-size: 0.9rem;
+  }
+
+  .preview-box {
+    height: 120px;
+  }
+}
